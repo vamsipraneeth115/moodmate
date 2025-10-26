@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/background_gradient"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/quoteText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Quote placeholder"
+        android:textColor="#343434"
+        android:layout_weight="1"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:fontFamily="sans-serif-light"
+        android:background="@drawable/quote_card"
+        android:textSize="22sp"
+        android:padding="28dp" />
+
+</LinearLayout>
